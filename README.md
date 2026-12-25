@@ -8,7 +8,10 @@
   <a href="https://tappiano.ragcodes.com/"><img width="49%" alt="指尖琴 Tap Piano · Apple Watch" src="art/piano.png"></a>
 </p>
 
-<p align="center"><a href="https://tactly.ragcodes.com/">Tactly 键盘猫</a>　·　<a href="https://tappiano.ragcodes.com/">指尖琴 Tap Piano</a></p>
+<p align="center">
+  <a href="https://www.xiaohongshu.com/user/profile/689976c2000000002802c811"><strong>小红书 ↗</strong></a>　·　
+  <a href="https://www.douyin.com/user/MS4wLjABAAAApmV6BhXKcdSVoCoDMnxyIdrolzuHUNcAMBL4o0VePe3RgZW1kR3RAXkyHZRrY2P3"><strong>抖音 ↗</strong></a>
+</p>
 
 ---
 
